@@ -1,0 +1,6 @@
+f = open(&quot;student.txt&quot;,&quot;w&quot;)
+f.write(&quot;Roll number: 54\nName: sreeraj \nAge: 21&quot;)
+f.close()
+f = open(&quot;student.txt&quot;)
+print(f.read())
+f.close()
